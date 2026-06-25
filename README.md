@@ -87,13 +87,6 @@ I aspire to build scalable software products that benefit businesses, communitie
 
 ---
 
-## 📫 Connect With Me
-
-- GitHub: https://github.com/saramohamm
-- LinkedIn: Add your LinkedIn URL
-- Portfolio: Add your Portfolio URL
-
----
 
 > "The best among people are those who are most beneficial to others."
 
