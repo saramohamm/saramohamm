@@ -64,7 +64,6 @@ Building technology that solves real-world problems and creates positive impact.
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=saramohamm&show_icons=true&theme=tokyonight" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saramohamm&layout=compact&theme=tokyonight" />
 </p>
 
